@@ -1,3 +1,3 @@
 # 1project-demo
-this is my first project <br>
-auther-Chaitanya Thorat
+This Is My First Project <br>
+Auther-Chaitanya Thorat
